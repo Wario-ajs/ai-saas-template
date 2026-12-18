@@ -7,6 +7,12 @@
 1. Arquivo `.md` no disco: use o caminho. Colada no chat: grave em `ficha-discovery.md` na raiz **só depois** de dizer ao usuário que vai gravar (é o único arquivo criado antes do diagnóstico) ou peça o arquivo.
 2. Ficha em Google Docs: peça o download em Markdown (Arquivo → Fazer download → Markdown).
 
+## 1.1 Pasta de discovery (recomendado)
+Em vez de um arquivo, o usuário pode entregar a **pasta** (`/startup discovery`), com `ficha.md` e `cards/*.md`.
+- `python tools/startup.py ficha discovery` lista os cards e analisa a `ficha.md`.
+- Os cards são **referência** para o pré-preenchimento: leia só o card ligado à seção que está preenchendo (problema, features, requisitos, técnico, riscos). A Ficha vale sobre o card em caso de conflito.
+- Rode `aplicar` com `--ficha discovery`: a pasta inteira é arquivada em `ARTEFATO/_logs/discovery/arquivo/`. Depois do startup ela não é relida.
+
 ## 2. Analisar (sem ler a Ficha inteira duas vezes)
 Rode `python tools/startup.py ficha <arquivo>`. A saída traz: respostas do formulário já mapeadas, pontuação e nível pela Ficha, **BLOQUEIOS**, **PENDÊNCIAS**, campos ❔ por seção e o mapa Ficha → SOURCE.
 Leia a Ficha em si só para entender o conteúdo das seções que alimentam o pré-preenchimento (seção 4). Sem terminal: aplique as regras abaixo lendo a Ficha.

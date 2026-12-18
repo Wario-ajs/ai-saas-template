@@ -1,6 +1,6 @@
 ---
 tipo_template: ai-saas-template
-versao_template: 5.7
+versao_template: 5.8
 ---
 
 # 🚀 STARTUP — modo "Startup building" · `ai-saas-template`

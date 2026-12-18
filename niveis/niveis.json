@@ -1,7 +1,7 @@
 {
   "tipo": "saas",
   "repo": "ai-saas-template",
-  "versao_template": "5.7",
+  "versao_template": "5.8",
   "niveis": {
     "SIMPLES": {
       "obrigatorios": [
